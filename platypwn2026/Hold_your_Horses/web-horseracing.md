@@ -122,7 +122,7 @@ Sau đó gửi body, cộng whitespace để đủ 128 byte:
 
 Handler vẫn chấp nhận vì không kiểm tra lại race đã bắt đầu hay chưa.
 
-## Script tối giản
+## Script
 
 ```python
 import http.client
